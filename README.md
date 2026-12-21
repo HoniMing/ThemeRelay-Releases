@@ -1,9 +1,9 @@
-# 轻传 1.6.0
+# 轻传 1.6.1
 
 在 Windows 电脑与已配对的 Android 手机之间传输文件。本仓库仅发布安装包、更新数据和说明。
 
-- [下载 Android 安装包](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.0.apk)
-- [下载 Windows x64 安装包](https://github.com/HoniMing/ThemeRelay-Releases/releases/download/v1.6.0/ThemeRelay-Windows-1.6.0.exe)
+- [下载 Android 安装包](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.1.apk)
+- [下载 Windows x64 安装包](https://github.com/HoniMing/ThemeRelay-Releases/releases/download/v1.6.1/ThemeRelay-Windows-1.6.1.exe)
 - [查看文件 SHA-256](SHA256SUMS)
 
 ## 首次升级
@@ -17,3 +17,11 @@ Windows 1.5.x 用户请先完成传输，再从托盘退出轻传，运行上面
 从 1.6.0 起，默认检查官方更新。安卓无需连接电脑也能检查更新，并保留已配对电脑更新通道。若曾填写自定义更新地址，清空并保存可恢复默认。访问 GitHub 受限时请检查网络。
 
 仅与自己信任的设备配对。请勿公开配对码。发送同名文件会替换目标目录里的旧文件。
+
+## 1.6.1 电脑间共享
+
+两台电脑和手机都升级至 1.6.1。新电脑打开「电脑间共享」，选择「我是新电脑」，填备注并生成两分钟有效的一次性共享码。原电脑选择「我是原电脑」，输入共享码，核对备注，勾选在线手机后确认。仅向可信电脑授权，授权后可发送及替换同名文件，原电脑仍能使用。共享码不要转发或截图公开。
+
+每台新电脑分别操作一次。由手机直接绑定的电脑才能发起共享，受邀电脑不能继续转授权。可在手机「已授权电脑」按备注和标识单独撤销，已撤销的电脑须经手机直接确认才能再次接入。离线手机需上线后再共享。
+
+Windows 完整安装包新增安装位置选择和托盘菜单。界面在线更新不替换主程序。请先完成传输，从托盘退出后再安装。更换位置时不会自动删除旧目录。
