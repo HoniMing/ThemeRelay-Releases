@@ -1,10 +1,16 @@
-# 轻传 1.6.2
+# 轻传 1.6.3
 
 在 Windows 电脑与已配对的 Android 手机之间传输文件。本仓库仅发布安装包、更新数据和说明。
 
-- [下载 Android 安装包](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.2.apk)
+- [下载 Android 安装包](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.3.apk)
 - [下载 Windows x64 基础安装包 1.6.1，打开后检查更新](https://github.com/HoniMing/ThemeRelay-Releases/releases/download/v1.6.1/ThemeRelay-Windows-1.6.1.exe)
 - [查看文件 SHA-256](SHA256SUMS)
+
+## 1.6.3 更新
+
+- vivo 和 iQOO 的 Android 11 及以上设备可在手机「接收目录」中点击「使用内部存储根目录」，按系统提示允许轻传访问所有文件。此权限范围大，按需开启。仅向可信电脑授权，同名文件校验后会替换。电脑无法代为开启该权限。
+- 原来的文件夹授权仍可使用。选择普通文件夹后可在系统设置中关闭轻传的所有文件访问权限。根目录模式下撤销权限会暂停保存，重新授权或选择文件夹后恢复。
+- 手机扫码取景按相机实际方向等比居中显示，解决长屏预览拉伸。电脑端同步显示根目录状态。
 
 ## 1.6.2 更新
 
