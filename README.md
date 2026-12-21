@@ -1,10 +1,16 @@
-# 轻传 1.6.1
+# 轻传 1.6.2
 
 在 Windows 电脑与已配对的 Android 手机之间传输文件。本仓库仅发布安装包、更新数据和说明。
 
-- [下载 Android 安装包](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.1.apk)
-- [下载 Windows x64 安装包](https://github.com/HoniMing/ThemeRelay-Releases/releases/download/v1.6.1/ThemeRelay-Windows-1.6.1.exe)
+- [下载 Android 安装包](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.2.apk)
+- [下载 Windows x64 基础安装包 1.6.1，打开后检查更新](https://github.com/HoniMing/ThemeRelay-Releases/releases/download/v1.6.1/ThemeRelay-Windows-1.6.1.exe)
 - [查看文件 SHA-256](SHA256SUMS)
+
+## 1.6.2 更新
+
+手机接收页精简了重复提示，优化了长机型名、目录和窄屏上的按钮排版。OPPO 首次选择目录优先定位到内部存储下的 1 文件夹，vivo 从内部存储开始选择。实际可选位置以系统授权为准，已选目录继续保留。
+
+电脑端更新了底部操作按钮和滚动条。已有用户可在应用内检查更新，手机端安装仍需系统确认。
 
 ## 首次升级
 
