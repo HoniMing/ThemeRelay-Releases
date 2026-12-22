@@ -2,13 +2,13 @@
 
 在 Windows 电脑和已配对的 Android 手机上收发文件。本仓库只发布安装包、更新数据和说明。
 
-- [Windows x64 完整安装包 1.6.7](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-Windows-1.6.7.exe)
+- [Windows x64 完整安装包 1.6.8](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-Windows-1.6.8.exe)
 - [Android 安装包 1.6.5](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.5.apk)
 - [文件 SHA-256](SHA256SUMS)
 
-## Windows 1.6.7
+## Windows 1.6.8
 
-简约界面支持深浅模式，右上角菜单按内容收窄。程序运行时定期检查新版，发现新版后在顶部显示更新入口。
+启动时读取 Windows 已开启的本地 HTTP 代理以检查更新。简约界面支持深浅模式，右上角菜单按内容收窄。程序运行时定期检查新版，发现新版后在顶部显示更新入口。
 
 已有用户可在应用内更新界面。要启用新版托盘菜单、系统通知和窗口控件，请先完成传输，从托盘退出轻传，下载上方完整安装包并覆盖安装到原目录。保留现有配对。右键托盘图标可直接检查更新。
 
