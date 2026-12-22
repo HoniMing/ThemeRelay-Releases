@@ -1,10 +1,22 @@
-# 轻传 1.6.3
+# 轻传
 
-在 Windows 电脑与已配对的 Android 手机之间传输文件。本仓库仅发布安装包、更新数据和说明。
+在 Windows 电脑和已配对的 Android 手机上收发文件。本仓库只发布安装包、更新数据和说明。
 
-- [下载 Android 安装包](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.3.apk)
-- [下载 Windows x64 基础安装包 1.6.1，打开后检查更新](https://github.com/HoniMing/ThemeRelay-Releases/releases/download/v1.6.1/ThemeRelay-Windows-1.6.1.exe)
-- [查看文件 SHA-256](SHA256SUMS)
+- [Windows x64 完整安装包 1.6.7](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-Windows-1.6.7.exe)
+- [Android 安装包 1.6.5](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.5.apk)
+- [文件 SHA-256](SHA256SUMS)
+
+## Windows 1.6.7
+
+简约界面支持深浅模式，右上角菜单按内容收窄。程序运行时定期检查新版，发现新版后在顶部显示更新入口。
+
+已有用户可在应用内更新界面。要启用新版托盘菜单、系统通知和窗口控件，请先完成传输，从托盘退出轻传，下载上方完整安装包并覆盖安装到原目录。保留现有配对。右键托盘图标可直接检查更新。
+
+## Android 1.6.5
+
+后台接收和等待时保持亮屏默认开启，沿用已有设置。首次开启接收时请允许通知。切换应用或锁屏后，空闲 10 分钟自动暂停，传输中不中断，返回应用后恢复。实际后台表现受系统省电策略影响。
+
+Android 11 及以上可选择「开启自动保存」，允许所有文件访问后使用本机默认路径。vivo 和 iQOO 使用内部存储根目录，华为使用 Huawei/Themes，OPPO 使用 1，其余默认 Download/轻传。已选目录继续有效。所有文件访问权限范围较大，也可仅授权自定义目录。只与可信电脑配对，同名文件校验后替换。
 
 ## 1.6.3 更新
 
@@ -37,3 +49,4 @@ Windows 1.5.x 用户请先完成传输，再从托盘退出轻传，运行上面
 每台新电脑分别操作一次。由手机直接绑定的电脑才能发起共享，受邀电脑不能继续转授权。可在手机「已授权电脑」按备注和标识单独撤销，已撤销的电脑须经手机直接确认才能再次接入。离线手机需上线后再共享。
 
 Windows 完整安装包新增安装位置选择和托盘菜单。界面在线更新不替换主程序。请先完成传输，从托盘退出后再安装。更换位置时不会自动删除旧目录。
+
