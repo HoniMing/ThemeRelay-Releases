@@ -2,17 +2,19 @@
 
 在 Windows 电脑和已配对的 Android 手机上收发文件。本仓库只发布安装包、更新数据和说明。
 
-- [Windows x64 完整安装包 1.6.8](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-Windows-1.6.8.exe)
-- [Android 安装包 1.6.5](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.5.apk)
+- [Windows x64 完整安装包 1.6.9](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-Windows-1.6.9.exe)
+- [Android 安装包 1.6.6](https://raw.githubusercontent.com/HoniMing/ThemeRelay-Releases/main/ThemeRelay-1.6.6.apk)
 - [文件 SHA-256](SHA256SUMS)
 
-## Windows 1.6.8
+## Windows 1.6.9
 
-启动时读取 Windows 已开启的本地 HTTP 代理以检查更新。简约界面支持深浅模式，右上角菜单按内容收窄。程序运行时定期检查新版，发现新版后在顶部显示更新入口。
+电脑端扫码安装包已同步到 Android 1.6.6。启动时读取 Windows 已开启的本地 HTTP 代理以检查更新。简约界面支持深浅模式，右上角菜单按内容收窄。程序运行时定期检查新版，发现新版后在顶部显示更新入口。
 
 已有用户可在应用内更新界面。要启用新版托盘菜单、系统通知和窗口控件，请先完成传输，从托盘退出轻传，下载上方完整安装包并覆盖安装到原目录。保留现有配对。右键托盘图标可直接检查更新。
 
-## Android 1.6.5
+## Android 1.6.6
+
+接收首页分区显示连接、保存位置和传输动态，支持深浅色模式。文件保存并校验成功后显示绿色对勾，暂停或断开最后一台电脑时清除。版本号移到「关于轻传」。
 
 后台接收和等待时保持亮屏默认开启，沿用已有设置。首次开启接收时请允许通知。切换应用或锁屏后，空闲 10 分钟自动暂停，传输中不中断，返回应用后恢复。实际后台表现受系统省电策略影响。
 
